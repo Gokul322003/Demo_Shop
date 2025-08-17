@@ -58,7 +58,7 @@ test('E2E', async ({ page }) => {
     // check terms and conditions
     await cartPage.TermsAndConditions();
 
-    // checkoutpage
+    // checkoutp
 
     const CheckOutPage = new CheckOut(page);
     await CheckOutPage.checkout();
