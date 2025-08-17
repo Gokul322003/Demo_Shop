@@ -15,7 +15,7 @@ class ConfirmOrder{
 
     async ConfirmOrderContinue(){
         await this.ConfirmOrderContinueBtn.click();
-        await this.page.waitForTimeout(7000);
+        
     }
 
 }

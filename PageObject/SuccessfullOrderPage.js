@@ -1,16 +1,16 @@
-class SuccessfullOrder{
+class SuccessfulOrder{
     constructor(page){
         this.page = page;
-        this.successfullMessage = page.locator(".title")
+        this.successfulMessage = page.locator(".title")
         this.OrderId=page.locator(".details");
-        this.continueShopping = page.locator("//input[@value='Continue']");
+        this.continueShopping = page.locator(".buttons input");
 
 
 
     }
 
     async VerifySuccessMessage(){
-        const SuccessMessage = await this.successfullMessage.innerText();
+        const SuccessMessage = await this.successfulMessage.innerText();
         console.log(SuccessMessage);
 
     }
@@ -19,7 +19,7 @@ class SuccessfullOrder{
         const SuccessOrderId = await this.OrderId.innerText();
         console.log(SuccessOrderId)
         await this.continueShopping.click();
-        await this.page.waitForTimeout(3000);
+        
 }
 }
-export {SuccessfullOrder};
+export {SuccessfulOrder};
